@@ -6,4 +6,4 @@
 * OSM = OpenStreetMap
 * S3 = Simple Storage Service (Amazon)
 * TMS = Tiled Map Service
-* VRT = 
+* VRT = an index to multiple image files, which makes GDAL read it as if it was a mosaic
