@@ -1,0 +1,9 @@
+* CSW = Catalogue Service for Web
+* GSD = ground spatial distance
+* HOT = Humanitarian OpenStreetMap Team
+* OAM = OpenAerialMap
+* OIN = Open Immagery Network
+* OSM = OpenStreetMap
+* S3 = Simple Storage Service (Amazon)
+* TMS = Tiled Map Service
+* VRT = 
